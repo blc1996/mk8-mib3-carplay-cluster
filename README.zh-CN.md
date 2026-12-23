@@ -1,4 +1,4 @@
-# 大众 Golf Mk8 MIB3 (MOI3) CarPlay 仪表盘投屏导航
+# 大众 Golf Mk8 MIB3 (MOI3) CarPlay 仪表盘投屏导航 & 自动启停默认关闭
 
 > **语言:** [English](README.md) | 简体中文
 
@@ -6,7 +6,7 @@
 > **[前往 `blc1996/mib3-carplay-cluster` ->](https://github.com/blc1996/mib3-carplay-cluster)**  
 > 由于 GitHub 全局搜索不会索引 fork 仓库，本仓库作为可搜索的入口页面，直接指向包含全部源码、预编译 `aarch64` 二进制、中英文文档及实车安装照片的活跃 fork。
 
-在搭载 **MIB3（LG / MOI3）** 车机的 **大众 Golf Mk8（MQB Evo、GTI / R）** 上，将 **Apple CarPlay 苹果地图** 实时投屏至 **Digital Cockpit Pro 全液晶仪表盘** — 支持 **2024+ SFD2 锁定**、**无 GEM 工程菜单权限** 的车辆。
+在搭载 **MIB3（LG / MOI3）** 车机的 **大众 Golf Mk8（MQB Evo、GTI / R）** 上，将 **Apple CarPlay 苹果地图** 实时投屏至 **Digital Cockpit Pro 全液晶仪表盘**，并提供可选的纯 RAM **自动启停默认关闭（Auto Start-Stop Off）** 模块 — 支持 **2024+ SFD2 锁定**、**无 GEM 工程菜单权限** 的车辆。
 
 | 夜间双屏效果 | 仪表盘近景 |
 | :---: | :---: |
@@ -46,7 +46,7 @@
 
 ## 关键词
 
-大众高尔夫 8 · VW Golf Mk8 · MQB Evo · GTI · Golf R · MIB3 LG · MOI3 · Digital Cockpit Pro · Apple CarPlay · 苹果地图 · 仪表盘投屏 · SFD2 · 免 GEM · `5H0035877D` · SW `1990` · 自动启停默认关闭
+大众高尔夫 8 · VW Golf Mk8 · MQB Evo · GTI · Golf R · MIB3 LG · MOI3 · Digital Cockpit Pro · Apple CarPlay · 苹果地图 · 仪表盘投屏 · SFD2 · 免 GEM · `5H0035877D` · SW `1990` · 自动启停默认关闭 · Auto Start-Stop Off
 
 ## 致谢
 

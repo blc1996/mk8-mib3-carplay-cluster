@@ -1,4 +1,4 @@
-# VW Golf Mk8 MIB3 (MOI3) CarPlay Instrument Cluster
+# VW Golf Mk8 MIB3 (MOI3) CarPlay Instrument Cluster & Auto Start-Stop Off
 
 > **Language:** English | [简体中文](README.zh-CN.md)
 
@@ -6,7 +6,7 @@
 > **[Go to `blc1996/mib3-carplay-cluster` ->](https://github.com/blc1996/mib3-carplay-cluster)**  
 > GitHub excludes forks from global search results, so this repository serves as a searchable landing page pointing directly to the active fork containing all source code, prebuilt `aarch64` binaries, documentation, and installation photos.
 
-Bring **Apple CarPlay Apple Maps** directly into the **VW Digital Cockpit Pro** instrument cluster on **Volkswagen Golf Mk8 (MQB Evo, GTI / R)** head units running **MIB3 (LG / MOI3)** — including **2024+ SFD2-locked** cars with **no GEM access**.
+Bring **Apple CarPlay Apple Maps** directly into the **VW Digital Cockpit Pro** instrument cluster — plus an optional RAM-only **Auto Start-Stop default-OFF** module — on **Volkswagen Golf Mk8 (MQB Evo, GTI / R)** head units running **MIB3 (LG / MOI3)**, including **2024+ SFD2-locked** cars with **no GEM access**.
 
 | Dual-Screen Night Mode | Instrument Cluster Close-Up |
 | :---: | :---: |
@@ -46,7 +46,7 @@ This project builds on [`aslaniar/mib3-carplay-cluster`](https://github.com/asla
 
 ## Keywords
 
-Volkswagen Golf Mk8 · MQB Evo · GTI · Golf R · MIB3 LG · MOI3 · Digital Cockpit Pro · Apple CarPlay · Apple Maps · Instrument Cluster · Alternate Screen · SFD2 · No GEM · `5H0035877D` · SW `1990` · Auto Start-Stop Off
+Volkswagen Golf Mk8 · MQB Evo · GTI · Golf R · MIB3 LG · MOI3 · Digital Cockpit Pro · Apple CarPlay · Apple Maps · Instrument Cluster · Alternate Screen · SFD2 · No GEM · `5H0035877D` · SW `1990` · Auto Start-Stop Off · Start-Stop Disable
 
 ## Credits
 
