@@ -33,6 +33,8 @@
 - **动态 `AirPlayReceiverSession` 偏移发现**：启动时扫描 AArch64 指令动态捕获 `pairVerifySession` 与 `aesKey` 结构体偏移，不再依赖 `MU0883` 硬编码偏移。
 - **免 GEM / 免 SFD2 的纯 RAM 持久化启动**：通过 `prework_btapp.sh` + `cluster_manager.py` 启动，内置安全模式熔断器，并支持在任意 FAT32 U 盘放置 **`mib3shim.disable`** 反向开关随时停用。
 - **可选自动启停默认关闭**：按需启用的纯 RAM Java 8 代理（`startstop_off.jar`），每个点火周期自动关闭一次启停功能，无需解锁 SFD2 或修改磁盘 `.jar`（默认关闭，仅在显式复制至 U 盘后生效）。
+- **安全区调优与仪表始终深色模式**：`VA2 = 416,56,448,336` 在全局视图下完整避开左右双圆盘与上下栏并保持 `classification=2`；`MIB3_SHIM_NIGHT=1` 独立将仪表地图设为深色，不影响中控屏日夜切换。
+- **可选方向盘语音键（PTT）短按切驾驶模式**：按需启用的纯 RAM Java 8 代理（`ptt_mode.jar`），短按屏蔽原厂语音并循环切换驾驶模式（`Comfort → Sport → Custom → Eco → Comfort`），保留长按呼出 Siri。
 
 ## 文档导航（位于 `blc1996/mib3-carplay-cluster`）
 
@@ -42,11 +44,12 @@
 | Golf Mk8 技术指南与安装截图 | [docs/golf-mk8-guide.md](https://github.com/blc1996/mib3-carplay-cluster/blob/main/docs/golf-mk8-guide.md) | [docs/golf-mk8-guide.zh-CN.md](https://github.com/blc1996/mib3-carplay-cluster/blob/main/docs/golf-mk8-guide.zh-CN.md) |
 | 原理解析（架构与注入流程） | [docs/how-it-works.md](https://github.com/blc1996/mib3-carplay-cluster/blob/main/docs/how-it-works.md) | [docs/how-it-works.zh-CN.md](https://github.com/blc1996/mib3-carplay-cluster/blob/main/docs/how-it-works.zh-CN.md) |
 | 可选自动启停默认关闭模块 | [contrib/startstop-off/README.md](https://github.com/blc1996/mib3-carplay-cluster/blob/main/contrib/startstop-off/README.md) | [contrib/startstop-off/README.zh-CN.md](https://github.com/blc1996/mib3-carplay-cluster/blob/main/contrib/startstop-off/README.zh-CN.md) |
+| 可选语音键短按切驾驶模式模块 | [contrib/ptt-mode/README.md](https://github.com/blc1996/mib3-carplay-cluster/blob/main/contrib/ptt-mode/README.md) | [contrib/ptt-mode/README.zh-CN.md](https://github.com/blc1996/mib3-carplay-cluster/blob/main/contrib/ptt-mode/README.zh-CN.md) |
 | Mod Center 集成脚本 | [contrib/mib3-lg-toolbox/README.md](https://github.com/blc1996/mib3-carplay-cluster/blob/main/contrib/mib3-lg-toolbox/README.md) | [contrib/mib3-lg-toolbox/README.zh-CN.md](https://github.com/blc1996/mib3-carplay-cluster/blob/main/contrib/mib3-lg-toolbox/README.zh-CN.md) |
 
 ## 关键词
 
-大众高尔夫 8 · VW Golf Mk8 · MQB Evo · GTI · Golf R · MIB3 LG · MOI3 · Digital Cockpit Pro · Apple CarPlay · 苹果地图 · 仪表盘投屏 · SFD2 · 免 GEM · `5H0035877D` · SW `1990` · 自动启停默认关闭 · Auto Start-Stop Off
+大众高尔夫 8 · VW Golf Mk8 · MQB Evo · GTI · Golf R · MIB3 LG · MOI3 · Digital Cockpit Pro · Apple CarPlay · 苹果地图 · 仪表盘投屏 · 始终深色 · Always Dark · SFD2 · 免 GEM · `5H0035877D` · SW `1990` · 自动启停默认关闭 · Auto Start-Stop Off · 驾驶模式 · Driving Mode · PTT · 语音键
 
 ## 致谢
 

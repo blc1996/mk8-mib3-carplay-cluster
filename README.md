@@ -33,6 +33,8 @@ This project builds on [`aslaniar/mib3-carplay-cluster`](https://github.com/asla
 - **Dynamic `AirPlayReceiverSession` offset discovery**: Runtime AArch64 instruction scanning locates `pairVerifySession` and `aesKey` struct offsets automatically instead of relying solely on hardcoded `MU0883` offsets.
 - **Persistent RAM-only boot without GEM or SFD2 unlock**: Launches via `prework_btapp.sh` + `cluster_manager.py` with a safe-mode circuit breaker and an opt-out **`mib3shim.disable`** kill-switch on any FAT32 USB drive.
 - **Optional Auto Start-Stop default-OFF**: Opt-in, RAM-only Java 8 agent (`startstop_off.jar`) that disables Start-Stop once per ignition cycle without patching disk `.jar` files or unlocking SFD2 (off unless explicitly copied to your USB drive).
+- **Tuned safe area & cluster Always-Dark mode**: `VA2 = 416,56,448,336` clears both circular Digital Cockpit Pro gauges and top/bottom bars while preserving `classification=2`; `MIB3_SHIM_NIGHT=1` forces dark mode on the cluster map independently of the center screen.
+- **Optional Steering-Wheel Voice Button (PTT) → Cycle Driving Mode**: Opt-in, RAM-only Java 8 agent (`ptt_mode.jar`) that remaps short-press Voice to cycle Driving Modes (`Comfort → Sport → Custom → Eco → Comfort`) without triggering native VW voice, while keeping long-press Siri intact.
 
 ## Quick Links (in `blc1996/mib3-carplay-cluster`)
 
@@ -42,11 +44,12 @@ This project builds on [`aslaniar/mib3-carplay-cluster`](https://github.com/asla
 | Golf Mk8 Technical Guide & Install Photos | [docs/golf-mk8-guide.md](https://github.com/blc1996/mib3-carplay-cluster/blob/main/docs/golf-mk8-guide.md) | [docs/golf-mk8-guide.zh-CN.md](https://github.com/blc1996/mib3-carplay-cluster/blob/main/docs/golf-mk8-guide.zh-CN.md) |
 | How It Works (Architecture & Injection) | [docs/how-it-works.md](https://github.com/blc1996/mib3-carplay-cluster/blob/main/docs/how-it-works.md) | [docs/how-it-works.zh-CN.md](https://github.com/blc1996/mib3-carplay-cluster/blob/main/docs/how-it-works.zh-CN.md) |
 | Optional Auto Start-Stop Default-OFF | [contrib/startstop-off/README.md](https://github.com/blc1996/mib3-carplay-cluster/blob/main/contrib/startstop-off/README.md) | [contrib/startstop-off/README.zh-CN.md](https://github.com/blc1996/mib3-carplay-cluster/blob/main/contrib/startstop-off/README.zh-CN.md) |
+| Optional PTT → Driving Mode Cycle | [contrib/ptt-mode/README.md](https://github.com/blc1996/mib3-carplay-cluster/blob/main/contrib/ptt-mode/README.md) | [contrib/ptt-mode/README.zh-CN.md](https://github.com/blc1996/mib3-carplay-cluster/blob/main/contrib/ptt-mode/README.zh-CN.md) |
 | Mod Center Integration Scripts | [contrib/mib3-lg-toolbox/README.md](https://github.com/blc1996/mib3-carplay-cluster/blob/main/contrib/mib3-lg-toolbox/README.md) | [contrib/mib3-lg-toolbox/README.zh-CN.md](https://github.com/blc1996/mib3-carplay-cluster/blob/main/contrib/mib3-lg-toolbox/README.zh-CN.md) |
 
 ## Keywords
 
-Volkswagen Golf Mk8 · MQB Evo · GTI · Golf R · MIB3 LG · MOI3 · Digital Cockpit Pro · Apple CarPlay · Apple Maps · Instrument Cluster · Alternate Screen · SFD2 · No GEM · `5H0035877D` · SW `1990` · Auto Start-Stop Off · Start-Stop Disable
+Volkswagen Golf Mk8 · MQB Evo · GTI · Golf R · MIB3 LG · MOI3 · Digital Cockpit Pro · Apple CarPlay · Apple Maps · Instrument Cluster · Alternate Screen · Always Dark · SFD2 · No GEM · `5H0035877D` · SW `1990` · Auto Start-Stop Off · Start-Stop Disable · Driving Mode · PTT · Voice Button
 
 ## Credits
 
